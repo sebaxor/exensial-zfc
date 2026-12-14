@@ -1,6 +1,6 @@
 # Exensial
 
-> **Archived (2026-12-14).** This was one of the explorations that led to eXensial. Its full history now lives in the `archivo/zfc/main` branch of `sebaxor/exensial-cli`, where `docs/antecedentes/07_zfc.md` explains what it was and what is worth reusing.
+> **Archived (2026-12-14).** This was one of the explorations that led to eXensial. Its full history now lives in the `archivo/zfc/main` branch of `sebaxor/exensial`, where `docs/antecedentes/07_zfc.md` explains what it was and what is worth reusing.
 
 Exensial is a minimal TypeScript runtime for defining data collections and exposing standard REST CRUD at runtime.
 
